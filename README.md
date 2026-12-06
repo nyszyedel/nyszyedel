@@ -4,7 +4,7 @@ Java & Spring developer from Vienna. I like digging into how things work under t
 
 ### 🔨 Currently building
 
-**[spring-security-inspector](https://github.com/nik230395/spring-security-inspector)**: see which `SecurityFilterChain` handles a request. One Actuator endpoint lists every chain in order, with its request matcher and filters.
+**[spring-security-inspector](https://github.com/nyszyedel/spring-security-inspector)**: see which `SecurityFilterChain` handles a request. One Actuator endpoint lists every chain in order, with its request matcher and filters.
 
 ### 🌍 Open-source contributions
 
@@ -20,4 +20,4 @@ Java & Spring developer from Vienna. I like digging into how things work under t
 
 ### 📫 Contact
 
-[LinkedIn](https://linkedin.com/in/aleksandar-nikolic-4a70a03a6) · [X @nikolic_dev](https://x.com/nikolic_dev) · Vienna, Austria
+[LinkedIn](https://linkedin.com/in/aleksandar-nikolic-4a70a03a6) · [X @nyszyedel](https://x.com/nyszyedel) · Vienna, Austria
