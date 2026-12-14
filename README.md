@@ -1,10 +1,14 @@
-## Hi, I'm Aleksandar
+## Aleksandar Nikolic
 
-Java & Spring developer from Vienna. I like digging into how things work under the hood, from Spring Security internals to bytecode and debuggers.
+Java & Spring engineer, Vienna.
 
-### Currently building
+I build tooling for Spring Boot applications in production: security analysis, runtime inspection and AI agent integration. I also contribute to the decompilers and debuggers I work with: jadx, x64dbg, Recaf and dnSpy.
 
-**[spring-security-inspector](https://github.com/nyszyedel/spring-security-inspector)**: see which `SecurityFilterChain` handles a request. One Actuator endpoint lists every chain in order, with its request matcher and filters.
+### Projects
+
+**[spring-security-inspector](https://github.com/nyszyedel/spring-security-inspector)**: shows which `SecurityFilterChain` handles a request, which filters it runs, whether a user gets in, and which chains are never reached. Servlet and WebFlux, with a web UI served by Actuator.
+
+**[sprig-mcp](https://github.com/nyszyedel/sprig-mcp)**: MCP server that gives AI agents like Claude Code or Cursor access to a running Spring Boot application through Actuator, including health, beans, configuration, security chains, metrics, thread dumps and migrations. Single Rust binary, `brew install nyszyedel/tap/sprig-mcp`.
 
 ### Open-source contributions
 
@@ -13,11 +17,12 @@ Java & Spring developer from Vienna. I like digging into how things work under t
 | [jadx](https://github.com/skylot/jadx) | [Keep backslashes in DOT graph labels](https://github.com/skylot/jadx/pull/3131) · [Unicode XID checks for resource names](https://github.com/skylot/jadx/pull/3130) |
 | [x64dbg](https://github.com/x64dbg/x64dbg) | [Use the host PATH separator when running windeployqt](https://github.com/x64dbg/x64dbg/pull/4035) |
 | [Recaf](https://github.com/Col-E/Recaf) | [Show all config sections in one scrollable pane](https://github.com/Col-E/Recaf/pull/1058) |
+| [dnSpyEx](https://github.com/dnSpyEx/dnSpy) | [Autos window for the debugger](https://github.com/dnSpyEx/dnSpy/issues/4) |
 
-### Tech
+### Stack
 
-[![Skills](https://skillicons.dev/icons?i=java,spring,ts,react,angular,nextjs,nodejs,go,rust,cs,linux&perline=11)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=java,spring,rust,ts,react,angular,nextjs,nodejs,go,cs,linux&perline=11)](https://skillicons.dev)
 
 ### Contact
 
-[LinkedIn](https://linkedin.com/in/aleksandar-nikolic-4a70a03a6) · [X @nyszyedel](https://x.com/nyszyedel) · Vienna, Austria
+[LinkedIn](https://linkedin.com/in/aleksandar-nikolic-4a70a03a6) · [X @nyszyedel](https://x.com/nyszyedel)
