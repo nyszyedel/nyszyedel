@@ -23,6 +23,21 @@ I build tooling for Spring Boot applications in production: security analysis, r
 
 [![Skills](https://skillicons.dev/icons?i=java,spring,rust,ts,react,angular,nextjs,nodejs,go,cs,linux&perline=11)](https://skillicons.dev)
 
+### GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="cards/stats-dark.svg">
+  <img src="cards/stats-light.svg" alt="GitHub stats" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="cards/languages-dark.svg">
+  <img src="cards/languages-light.svg" alt="Most used languages" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="cards/contributions-dark.svg">
+  <img src="cards/contributions-light.svg" alt="Contributions in the last year" width="99%">
+</picture>
+
 ### Contact
 
 [LinkedIn](https://linkedin.com/in/aleksandar-nikolic-4a70a03a6) · [X @nyszyedel](https://x.com/nyszyedel)

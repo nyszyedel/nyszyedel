@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="170" viewBox="0 0 450 170" role="img" aria-label="Aleksandar Nikolic&#39;s GitHub stats">
+  <style>
+    text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+    .title { font-size: 16px; font-weight: 600; fill: #e6edf3; }
+    .label { font-size: 13px; fill: #9198a1; }
+    .value { font-size: 13px; font-weight: 600; fill: #e6edf3; }
+    .small { font-size: 10px; fill: #9198a1; }
+  </style>
+  <rect x="0.5" y="0.5" width="449" height="169" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <text x="25" y="36" class="title">Aleksandar Nikolic&#39;s GitHub stats</text>
+  <text x="25" y="76" class="label">Total stars</text>
+  <text x="215" y="76" class="value" text-anchor="end">0</text>
+  <text x="25" y="110" class="label">Commits (last year)</text>
+  <text x="215" y="110" class="value" text-anchor="end">321</text>
+  <text x="25" y="144" class="label">Pull requests</text>
+  <text x="215" y="144" class="value" text-anchor="end">15</text>
+  <text x="235" y="76" class="label">Issues</text>
+  <text x="425" y="76" class="value" text-anchor="end">8</text>
+  <text x="235" y="110" class="label">Contributed to</text>
+  <text x="425" y="110" class="value" text-anchor="end">5</text>
+  <text x="235" y="144" class="label">Public repositories</text>
+  <text x="425" y="144" class="value" text-anchor="end">12</text>
+</svg>
