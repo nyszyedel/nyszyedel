@@ -8,8 +8,8 @@
   </style>
   <rect x="0.5" y="0.5" width="788" height="209" rx="8" fill="#ffffff" stroke="#d0d7de"/>
   <text x="25" y="36" class="title">Contributions</text>
-  <text x="25" y="62" class="label">Last year <tspan class="value">366</tspan></text>
-  <text x="225" y="62" class="label">Current streak <tspan class="value">0 days</tspan></text>
+  <text x="25" y="62" class="label">Last year <tspan class="value">420</tspan></text>
+  <text x="225" y="62" class="label">Current streak <tspan class="value">2 days</tspan></text>
   <text x="425" y="62" class="label">Longest streak <tspan class="value">14 days</tspan></text>
   <text x="53" y="84" class="small">Jan</text>
   <text x="109" y="84" class="small">Feb</text>
@@ -391,5 +391,6 @@
   <rect x="753" y="106" width="11" height="11" rx="2" fill="#9be9a8"><title>1 on 2026-12-21</title></rect>
   <rect x="753" y="120" width="11" height="11" rx="2" fill="#ebedf0"><title>0 on 2026-12-22</title></rect>
   <rect x="753" y="134" width="11" height="11" rx="2" fill="#ebedf0"><title>0 on 2026-12-23</title></rect>
-  <rect x="753" y="148" width="11" height="11" rx="2" fill="#ebedf0"><title>0 on 2026-12-24</title></rect>
+  <rect x="753" y="148" width="11" height="11" rx="2" fill="#40c463"><title>28 on 2026-12-24</title></rect>
+  <rect x="753" y="162" width="11" height="11" rx="2" fill="#40c463"><title>26 on 2026-12-25</title></rect>
 </svg>
