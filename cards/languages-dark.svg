@@ -10,23 +10,23 @@
   <text x="25" y="36" class="title">Most used languages</text>
   <clipPath id="bar"><rect x="25" y="54" width="400" height="8" rx="4"/></clipPath>
   <rect x="25" y="54" width="400" height="8" rx="4" fill="#21262d"/>
-  <g clip-path="url(#bar)"><rect x="25" y="54" width="103.53944416119714" height="8" fill="#dea584"/><rect x="128.53944416119714" y="54" width="100.39661795529855" height="8" fill="#b07219"/><rect x="228.9360621164957" y="54" width="61.34176047889592" height="8" fill="#e34c26"/><rect x="290.2778225953916" y="54" width="60.96027295002442" height="8" fill="#3178c6"/><rect x="351.23809554541606" y="54" width="41.48404385385586" height="8" fill="#7355dd"/><rect x="392.7221393992719" y="54" width="32.277860600728125" height="8" fill="#663399"/></g>
+  <g clip-path="url(#bar)"><rect x="25" y="54" width="107.80491517626511" height="8" fill="#dea584"/><rect x="132.80491517626513" y="54" width="101.79925868898547" height="8" fill="#b07219"/><rect x="234.6041738652506" y="54" width="59.01013493261452" height="8" fill="#e34c26"/><rect x="293.61430879786514" y="54" width="57.25970874276858" height="8" fill="#3178c6"/><rect x="350.8740175406337" y="54" width="43.80753394532242" height="8" fill="#7355dd"/><rect x="394.6815514859561" y="54" width="30.31844851404389" height="8" fill="#663399"/></g>
   <circle cx="30" cy="88" r="5" fill="#dea584"/>
   <text x="43" y="92" class="label">Rust</text>
-  <text x="215" y="92" class="value" text-anchor="end">25.9%</text>
+  <text x="215" y="92" class="value" text-anchor="end">27.0%</text>
   <circle cx="30" cy="114" r="5" fill="#b07219"/>
   <text x="43" y="118" class="label">Java</text>
-  <text x="215" y="118" class="value" text-anchor="end">25.1%</text>
+  <text x="215" y="118" class="value" text-anchor="end">25.4%</text>
   <circle cx="30" cy="140" r="5" fill="#e34c26"/>
   <text x="43" y="144" class="label">HTML</text>
-  <text x="215" y="144" class="value" text-anchor="end">15.3%</text>
+  <text x="215" y="144" class="value" text-anchor="end">14.8%</text>
   <circle cx="240" cy="88" r="5" fill="#3178c6"/>
   <text x="253" y="92" class="label">TypeScript</text>
-  <text x="425" y="92" class="value" text-anchor="end">15.2%</text>
+  <text x="425" y="92" class="value" text-anchor="end">14.3%</text>
   <circle cx="240" cy="114" r="5" fill="#7355dd"/>
   <text x="253" y="118" class="label">C#</text>
-  <text x="425" y="118" class="value" text-anchor="end">10.4%</text>
+  <text x="425" y="118" class="value" text-anchor="end">11.0%</text>
   <circle cx="240" cy="140" r="5" fill="#663399"/>
   <text x="253" y="144" class="label">CSS</text>
-  <text x="425" y="144" class="value" text-anchor="end">8.1%</text>
+  <text x="425" y="144" class="value" text-anchor="end">7.6%</text>
 </svg>
